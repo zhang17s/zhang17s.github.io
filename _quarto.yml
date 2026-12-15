@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: docs
+
+website: 
+  title: "zhang17s.github.io"
+  navbar:
+    left:
+      - href: zhang17s.github.io.qmd
+      - text: Home
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: style.css
+    toc: true 
+editor: visual
+
