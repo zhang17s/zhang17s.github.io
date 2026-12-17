@@ -1,0 +1,7 @@
+---
+title: "Graduate School"
+image: /images/worms.jpeg
+format: html
+---
+
+As a graduate student, I'm still working in the field of neuroimmunology. My research examines helminth immunotherapy in the context of multiple sclerosis oxidative injury. I primarily use mouse models and immunofluorescence microscopy in my day to day work.

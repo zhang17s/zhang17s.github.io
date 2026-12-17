@@ -1,16 +1,81 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "zhang17s.github.io",
+    "objectID": "research/undergrad/undergrad.html",
+    "href": "research/undergrad/undergrad.html",
+    "title": "Undergraduate Research",
     "section": "",
-    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.\n\n1 + 1\n\n[1] 2"
+    "text": "During my undergraduate degree, I got exposure to a wide range of research disciplines, from basic, translational, to clinical research. I had a very positive experience in my honours thesis research, where I looked at sex specific differences in helminth immunotherapy for a multiple sclerosis mouse model. Ultimately it made me interested in continuing in neuroimmunology, which is what I study in my graduate research."
   },
   {
-    "objectID": "index.html#quarto",
-    "href": "index.html#quarto",
-    "title": "zhang17s.github.io",
+    "objectID": "research/grad/grad.html",
+    "href": "research/grad/grad.html",
+    "title": "Graduate School",
     "section": "",
-    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.\n\n1 + 1\n\n[1] 2"
+    "text": "As a graduate student, I’m still working in the field of neuroimmunology. My research examines helminth immunotherapy in the context of multiple sclerosis oxidative injury. I primarily use mouse models and immunofluorescence microscopy in my day to day work."
+  },
+  {
+    "objectID": "hobbies/sunsets.html",
+    "href": "hobbies/sunsets.html",
+    "title": "Sunsets",
+    "section": "",
+    "text": "Photography is not one of my hobbies, but I enjoy taking photos of sunsets and sunrises (if I wake up in time).\nHere are some photos taken in Vancouver and abroad.",
+    "crumbs": [
+      "Sunsets"
+    ]
+  },
+  {
+    "objectID": "hobbies/ballet.html",
+    "href": "hobbies/ballet.html",
+    "title": "Ballet",
+    "section": "",
+    "text": "I started ballet before I ever thought about going into academia. It’s my go to hobby in grad school. I am at my happiest when I can make it to ballet class several times a week.\nUnlike the rest of my hobbies, I have no recent photos to show … I rarely take photos because it’s very integrated into my week.",
+    "crumbs": [
+      "Ballet"
+    ]
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Course\nCourse Title\nTerm Taken\n\n\n\n\nMICB 506A\nMicrobiological and Immunological Research\n2026W Term 1\n\n\nMICB 506B\nMicrobiological and Immunological Research\n2026W Term 2\n\n\nSTAT 545A\nExploratory Data Analysis\n2026W Term 1\n\n\nSTAT 545B\nExploratory Data Analysis\n2026W Term 2\n\n\nMICB 520D\nTeaching and Learning in the Life Sciences\n2026W Term 1"
+  },
+  {
+    "objectID": "hobbies/cafes.html",
+    "href": "hobbies/cafes.html",
+    "title": "Cafes",
+    "section": "",
+    "text": "I like cafe hopping during the weekends!",
+    "crumbs": [
+      "Cafes"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Susan Zhang",
+    "section": "",
+    "text": "Graduate Student in Microbiology & Immunology"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Susan Zhang",
+    "section": "Education",
+    "text": "Education\nBachelor of Science, Honours Microbiology & Immunology, The Unversity of British Columbia, 2020\nMaster of Science, Microbiology & Immunology, The University of British Columbia, 2026-Present"
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Susan Zhang",
+    "section": "Research",
+    "text": "Research\nI study an autoimmune condition known as multiple sclerosis (MS), which occurs when the body mistakenly attacks the myelin sheath that protects central nervous system neurons. Canada has one of the highest rates of MS in the world, but current therapies are ineffective for a portion of people living with MS. My research aims to provide new therapeutic targets and mechanistic insight that can help fill in this treatment gap\n\n\n\n\n\n\nTipTip\n\n\n\nVisit my research page to learn more about my work."
+  },
+  {
+    "objectID": "research/research.html",
+    "href": "research/research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Below is an overview of my research experience.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nGraduate School\n\n\n\n\n\n\n\n\n\n\n\n\nUndergraduate Research\n\n\n\n\n\nNo matching items"
   }
 ]

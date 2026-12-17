@@ -1,0 +1,12 @@
+---
+title: "Courses"
+format: html
+---
+
+| Course    | Course Title                               |  Term Taken  |
+|:----------|:-------------------------------------------|:------------:|
+| MICB 506A | Microbiological and Immunological Research | 2026W Term 1 |
+| MICB 506B | Microbiological and Immunological Research | 2026W Term 2 |
+| STAT 545A | Exploratory Data Analysis                  | 2026W Term 1 |
+| STAT 545B | Exploratory Data Analysis                  | 2026W Term 2 |
+| MICB 520D | Teaching and Learning in the Life Sciences | 2026W Term 1 |

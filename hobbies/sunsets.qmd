@@ -1,0 +1,24 @@
+---
+title: "Sunsets"
+format: html
+---
+
+Photography is not one of my hobbies, but I enjoy taking photos of sunsets and sunrises (if I wake up in time).
+
+Here are some photos taken in Vancouver and abroad.
+
+![](../images/ubc_sunset.jpeg)
+
+![](../images/empire_state_building_sunset.jpeg)
+
+![](../images/paris.jpeg)
+
+![](../images/shibuya.jpeg)
+
+![](../images/statue_of_liberty_sunset.jpeg)
+
+![](../images/wreck_beach.jpeg)
+
+![](../images/NYC.jpeg)
+
+![](../images/beijing_sunset.jpeg)

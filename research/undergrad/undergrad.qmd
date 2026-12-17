@@ -1,0 +1,7 @@
+---
+title: "Undergraduate Research"
+image: /images/brain_pic.jpg
+format: html
+---
+
+During my undergraduate degree, I got exposure to a wide range of research disciplines, from basic, translational, to clinical research. I had a very positive experience in my honours thesis research, where I looked at sex specific differences in helminth immunotherapy for a multiple sclerosis mouse model. Ultimately it made me interested in continuing in neuroimmunology, which is what I study in my graduate research.

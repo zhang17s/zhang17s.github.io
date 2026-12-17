@@ -1,0 +1,8 @@
+---
+title: "Cafes"
+format: html
+---
+
+I like cafe hopping during the weekends!
+
+![](../images/cafe.jpeg)

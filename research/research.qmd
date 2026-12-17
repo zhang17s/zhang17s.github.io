@@ -1,0 +1,13 @@
+---
+title: "Research"
+format: html
+
+listing:
+  contents:
+    - undergrad
+    - grad
+  type: grid
+  fields: [image, title]
+---
+
+Below is an overview of my research experience.

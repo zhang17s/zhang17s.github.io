@@ -3,11 +3,32 @@ project:
   output-dir: docs
 
 website: 
-  title: "zhang17s.github.io"
+  favicon:  images/favicon.jpeg
+  title: "Personal Website"
   navbar:
+    background: primary
+    search: true
     left:
-      - href: zhang17s.github.io.qmd
-      - text: Home
+      - href: index.qmd
+        text: Home
+        icon: house-door-fill
+      - href: courses.qmd
+        text: Courses
+      - href: research/research.qmd
+        text: Research
+      - sidebar:hobbies
+        
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - hobbies/ballet.qmd
+        - hobbies/cafes.qmd
+        - hobbies/sunsets.qmd
+
 format:
   html:
     theme:

@@ -1,11 +1,28 @@
 ---
-title: "zhang17s.github.io"
+title: "Susan Zhang"
+
+about:
+  template: jolla
+  image: images/headshot.jpeg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/zhang17s
 ---
 
-## Quarto
+*Graduate Student in Microbiology & Immunology*
 
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+## Education
 
-```{r}
-1 + 1
-```
+Bachelor of Science, Honours Microbiology & Immunology, The Unversity of British Columbia, 2020\
+Master of Science, Microbiology & Immunology, The University of British Columbia, 2026-Present
+
+## Research
+
+I study an autoimmune condition known as multiple sclerosis (MS), which occurs when the body mistakenly attacks the myelin sheath that protects central nervous system neurons. Canada has one of the highest rates of MS in the world, but current therapies are ineffective for a portion of people living with MS. My research aims to provide new therapeutic targets and mechanistic insight that can help fill in this treatment gap 
+
+::: {.callout-tip}
+## Tip
+
+Visit my [research](research/research.qmd) page to learn more about my work. 
+:::
